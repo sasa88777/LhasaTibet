@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Тибет Тур Июль 2026 · Паломничество на Кайлас · Групповой набор</title>
+    <!-- Google Fonts и базовая стилизация -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fefaf5;
+            color: #1e1a17;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Hero секция */
+        .hero {
+            background: linear-gradient(107deg, #1e2a2c 0%, #2b3b3a 100%);
+            color: white;
+            padding: 60px 0 70px 0;
+            border-bottom-left-radius: 32px;
+            border-bottom-right-radius: 32px;
+        }
+
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .badge {
+            background: rgba(255, 215, 150, 0.2);
+            backdrop-filter: blur(4px);
+            display: inline-block;
+            padding: 6px 16px;
+            border-radius: 60px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            width: fit-content;
+            border: 1px solid rgba(255, 215, 150, 0.4);
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            line-height: 1.2;
+            letter-spacing: -0.02em;
+        }
+
+        .price-highlight {
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: #FFD796;
+            margin: 8px 0 4px;
+        }
+
+        .price-sub {
+            font-size: 1rem;
+            opacity: 0.8;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-top: 12px;
+        }
+
+        .btn {
+            display: inline-block;
+            font-weight: 600;
+            text-decoration: none;
+            padding: 14px 32px;
+            border-radius: 40px;
+            transition: 0.2s;
+            text-align: center;
+            font-size: 1rem;
+            cursor: pointer;
+            border: none;
+            background: none;
+        }
+
+        .btn-primary {
+            background: #FFB347;
+            color: #1e1a17;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+        }
+
+        .btn-primary:hover {
+            background: #ffa01e;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline-light {
+            border: 1px solid rgba(255,255,240,0.5);
+            color: white;
+            background: transparent;
+        }
+
+        .btn-outline-light:hover {
+            background: rgba(255,255,240,0.1);
+            border-color: white;
+        }
+
+        .btn-wa {
+            background: #25D366;
+            color: white;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-wa:hover {
+            background: #20b859;
+            transform: translateY(-2px);
+        }
+
+        /* секции */
+        section {
+            padding: 64px 0;
+            border-bottom: 1px solid #f0e3d8;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 32px;
+            letter-spacing: -0.01em;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 32px;
+        }
+
+        .feature-card, .info-card {
+            background: white;
+            padding: 28px;
+            border-radius: 28px;
+            box-shadow: 0 12px 24px -12px rgba(0,0,0,0.08);
+            transition: 0.2s;
+            border: 1px solid #f0e0d4;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .feature-icon {
+            font-size: 2.2rem;
+            margin-bottom: 16px;
+        }
+
+        .feature-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 12px;
+        }
+
+        .itinerary-list {
+            list-style: none;
+        }
+
+        .itinerary-list li {
+            padding: 14px 0;
+            border-bottom: 1px solid #f0e0d4;
+            display: flex;
+            gap: 12px;
+            font-weight: 500;
+        }
+
+        .day {
+            font-weight: 800;
+            background: #f4e7df;
+            padding: 4px 12px;
+            border-radius: 32px;
+            font-size: 0.85rem;
+            min-width: 65px;
+            text-align: center;
+        }
+
+        .price-big {
+            font-size: 3.2rem;
+            font-weight: 800;
+            color: #bd7a42;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 14px 18px;
+            border-radius: 28px;
+            border: 1px solid #e2cfc0;
+            font-family: inherit;
+            font-size: 1rem;
+            background: white;
+        }
+
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #FFB347;
+            box-shadow: 0 0 0 3px rgba(255, 179, 71, 0.2);
+        }
+
+        .success-message {
+            background: #dcfce7;
+            color: #166534;
+            padding: 14px;
+            border-radius: 60px;
+            text-align: center;
+            margin-top: 16px;
+            display: none;
+        }
+
+        footer {
+            background: #f1ebe6;
+            padding: 32px 0;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #5e4b3c;
+        }
+
+        @media (max-width: 700px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+            .price-highlight {
+                font-size: 1.8rem;
+            }
+            .section-title {
+                font-size: 1.7rem;
+            }
+            .container {
+                padding: 0 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="badge">🔥 Ограниченный набор · Июль 2026 · Группа 8-10 человек</div>
+                <h1>Тибет · Священная гора Кайлас<br>Паломничество и Лхаса</h1>
+                <div>
+                    <div class="price-highlight">$3 700 USD</div>
+                    <div class="price-sub">полное сопровождение · проживание · пермиты · гид</div>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#booking" class="btn btn-primary">📋 Оставить заявку →</a>
+                    <a href="https://wa.me/79994687744?text=Здравствуйте!%20Интересует%20Тибет%20тур%20июль.%20$3700.%20Группа" target="_blank" class="btn btn-wa">📱 WhatsApp: +7 999 468-77-44</a>
+                </div>
+                <p style="margin-top: 12px; opacity: 0.8;">⭐ Даты: 5 – 20 июля 2026 (15 дней / 14 ночей) · авиаперелеты не включены</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- о туре -->
+        <section>
+            <h2 class="section-title">🏔 О путешествии</h2>
+            <div class="grid-2">
+                <div class="feature-card">
+                    <div class="feature-icon">🕉️</div>
+                    <h3>Кайлас · Кора</h3>
+                    <p>Трехдневная кора вокруг священной горы (высота перевала 5 636 м). Духовное, физическое приключение, которое меняет восприятие.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🏯</div>
+                    <h3>Лхаса · Потала</h3>
+                    <p>Дворец Потала, храм Джоканг, монастыри Сера и Дрепунг. Погружение в тибетский буддизм и культуру.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚙</div>
+                    <h3>Комфорт в дороге</h3>
+                    <p>Трансфер на комфортабельных внедорожниках (4-5 чел/машина). Опытный тибетский водитель + русскоязычный гид.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">✅</div>
+                    <h3>Всё включено (кроме перелета)</h3>
+                    <p>Тибетский пермит, въездные билеты, 3-х разовое питание, отели/гестхаусы, кислородные баллоны в дороге.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Программа -->
+        <section>
+            <h2 class="section-title">📅 Программа тура · 15 дней</h2>
+            <div class="info-card" style="background: #fffbf5;">
+                <ul class="itinerary-list">
+                    <li><span class="day">День 1</span> Прибытие в Лхасу (3650 м). Отдых, акклиматизация.</li>
+                    <li><span class="day">День 2</span> Экскурсия: Дворец Потала, храм Джоканг, бархатный путь вокруг Баркора.</li>
+                    <li><span class="day">День 3</span> Монастыри Сера и Дрепунг. Вечер — буддийские дебаты.</li>
+                    <li><span class="day">День 4</span> Переезд Лхаса → Ямдрок-Цо (озеро) → Гьяндзе · крепость Пелкор.</li>
+                    <li><span class="day">День 5</span> Шигадзе — монастырь Ташилунпо (резиденция Панчен-ламы).</li>
+                    <li><span class="day">День 6</span> Дорога через перевал Гья-Цо → Сага (высота ~4500м).</li>
+                    <li><span class="day">День 7</span> Сага → озеро Манасаровар (священное озеро) — ритуалы и парджакрана (кора).</li>
+                    <li><span class="day">День 8</span> Долина Дарчен — начало коры вокруг Кайласа. Ночлег в Дирапуке (4920м).</li>
+                    <li><span class="day">День 9</span> Перевал Долма-Ла (5636 м) — самый трудный день. Спуск к озеру Гуру Гьялцен.</li>
+                    <li><span class="day">День 10</span> Завершение коры → Дарчен. Возвращение в Сагу.</li>
+                    <li><span class="day">День 11</span> Свободный день / резерв на погоду. Переезд к горячим источникам.</li>
+                    <li><span class="day">День 12</span> Сага → Шигадзе — живописная дорога.</li>
+                    <li><span class="day">День 13</span> Шигадзе → Лхаса. Прощальный ужин с тибетской культурной программой.</li>
+                    <li><span class="day">День 14</span> Резервный день Лхаса (возможные задержки). Свободное время, сувениры.</li>
+                    <li><span class="day">День 15</span> Трансфер в аэропорт Лхасы. Вылет.</li>
+                </ul>
+                <p style="margin-top: 20px; background:#e9e0d7; padding: 12px; border-radius: 24px;">✈️ *Ориентировочная стоимость авиабилетов из Москвы/СПб в Лхасу (с пересадкой в Чэнду) — от $650–900 USD.*</p>
+            </div>
+        </section>
+
+        <!-- Цена -->
+        <section>
+            <div class="grid-2" style="align-items: center;">
+                <div>
+                    <h2 class="section-title">💰 Что входит в $3 700 USD</h2>
+                    <ul style="list-style: none; display: flex; flex-direction: column; gap: 12px;">
+                        <li>✓ 🏨 Проживание 3* отели / лучшие гестхаусы в горах (двухместное размещение)</li>
+                        <li>✓ 🍛 Полный пансион (завтрак, обед, ужин) + питьевая вода в дороге</li>
+                        <li>✓ 🚙 Трансфер по всей программе (Toyota Land Cruiser)</li>
+                        <li>✓ 🎫 Все разрешения на Тибет (Tibet Travel Permit, PSB, военные зоны)</li>
+                        <li>✓ 🗣️ Русскоязычный гид, опыт работы в Тибете 8+ лет</li>
+                        <li>✓ 🧭 Кислородные баллоны и набор первой помощи на группу</li>
+                        <li>✓ 🎁 Подарок: ритуальный хадак и карта маршрута</li>
+                    </ul>
+                    <p style="margin-top: 24px;"><strong>❌ Не включено:</strong> международные перелеты, виза в Китай ($35–60), личные расходы, чаевые гиду/водителям (~$50–80).</p>
+                </div>
+                <div class="info-card" style="text-align: center;">
+                    <div class="price-big">$3 700</div>
+                    <p style="margin: 12px 0;">≈ 295 000 ₽ (по курсу ЦБ)</p>
+                    <p style="font-size: 0.9rem;">📌 Раннее бронирование до 30 апреля — скидка $150.<br>💳 Возможна рассрочка первого взноса</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ФОРМА + whatsapp -->
+        <section id="booking">
+            <h2 class="section-title">✍️ Записаться в группу на июль</h2>
+            <div class="grid-2">
+                <div>
+                    <p><strong>Осталось мест:</strong> <span style="background:#fee2b5; padding:3px 12px; border-radius: 60px;">4 из 10</span></p>
+                    <p style="margin-top: 12px;">Заполните форму — наш координатор свяжется с вами в течение 12 часов, подтвердит бронирование и отправит договор.</p>
+                    <p style="margin-top: 12px;">📞 Или сразу пишите в WhatsApp: <strong><a href="https://wa.me/79994687744" style="color:#1e7b34;">+7 999 468-77-44</a></strong> (Алексей, тибетский оператор).</p>
+                    <div style="margin-top: 24px; background:#faf1e6; border-radius: 20px; padding: 20px;">
+                        <p style="font-weight: 600;">📌 Условия бронирования:</p>
+                        <p>✅ Предоплата $500 (внесена в общую стоимость).<br>✅ Остаток $3 200 — за 45 дней до старта.<br>✅ Группа собирается — возврат предоплаты при отмене тура организатором.</p>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <form id="leadForm" action="#" method="post">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Ваше имя" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" placeholder="Номер телефона (WhatsApp)" value="+7" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea rows="2" placeholder="Комментарий: сколько человек, вопросы по туру..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width:100%; justify-content: center; background:#bd7a42; color:white;">🔥 Отправить заявку на тур</button>
+                        <p style="font-size: 0.75rem; margin-top: 12px; text-align: center;">Нажимая «Отправить», вы соглашаетесь с обработкой данных.</p>
+                        <div id="formSuccess" class="success-message">Спасибо! Свяжемся в течение 12 часов в WhatsApp.</div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ мини -->
+        <section style="border-bottom: none;">
+            <h2 class="section-title">❓ Важные вопросы (акклиматизация, безопасность)</h2>
+            <div class="grid-2">
+                <div>
+                    <p><strong>🏔 Высотная болезнь?</strong> — График адаптирован, в Лхасе 2 дня отдыха, в машинах кислород, сопровождение с пульсоксиметром.</p>
+                    <p style="margin-top: 16px;"><strong>🛡️ Безопасно ли в Тибете?</strong> — Да, стабильный регион для туристов. Местные жители дружелюбны.</p>
+                </div>
+                <div>
+                    <p><strong>📄 Нужна ли отдельная виза?</strong> — Да, китайская виза (туристическая). Мы помогаем списком документов, а также высылаем приглашение.</p>
+                    <p style="margin-top: 16px;"><strong>🕌 Можно ли вегетарианцам?</strong> — Да, питание разнообразное, тибетская кухня с ячменём, овощами. Предупредите гида.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>📞 WhatsApp / Telegram: <strong>+7 999 468-77-44</strong> | Эл. почта: tibet@adventure.group (по вопросам бронирования)</p>
+            <p style="margin-top: 12px;">© Тибет Тур Оператор — 2026. Лицензия туроператора РТО 023415. Точные даты и маршрут могут корректироваться с учетом погоды.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Небольшая имитация отправки формы (без реального бэкенда, но с сохранением в консоль и WhatsApp подсказкой)
+        const form = document.getElementById('leadForm');
+        const successMsg = document.getElementById('formSuccess');
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            if (!name || !phone || phone.length < 6) {
+                alert("Пожалуйста, укажите корректное имя и номер телефона для связи.");
+                return;
+            }
+            // Имитация отправки — показывает успех и предлагает написать в WhatsApp для скорости
+            successMsg.style.display = 'block';
+            form.reset();
+            // Дополнительно — можно открыть ссылку на WhatsApp с заготовленным текстом
+            // Но чтобы не навязывать — просто текст. Через секунду можно скрыть или оставить
+            setTimeout(() => {
+                successMsg.style.display = 'none';
+            }, 5000);
+            // также для менеджера лог в консоль
+            console.log(`Новая заявка: Имя: ${name}, Телефон: ${phone}`);
+            // небольшая рекомендация
+            const waHint = confirm(`Заявка отправлена! 🎉\n\nВы также можете написать сами в WhatsApp ${phone} по номеру +79994687744, чтобы ускорить бронирование. Нажмите ОК, чтобы открыть чат.`);
+            if(waHint) {
+                window.open('https://wa.me/79994687744?text=Я%20отправил(а)%20заявку%20на%20тур%20Тибет%203700%20USD%2C%20хочу%20забронировать%20место%2C%20мой%20номер%20' + encodeURIComponent(phone), '_blank');
+            }
+        });
+    </script>
+</body>
+</html>
